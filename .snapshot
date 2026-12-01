@@ -1,5 +1,5 @@
-date=20261201
-created_at=2026-12-01T03:00:59+08:00
+date=20261202
+created_at=2026-12-02T03:00:32+08:00
 source_branch=feat/spatial-cross-attention-stage1-20261019
 source_commit=3ed54bc761250d29e87eece2fd4818bf1b1fe5e3
-parent_snapshot=13c008f3f9938f7a6d46b2cad8115f6d1e48dcd6
+parent_snapshot=c4b1720c928d0883b297f9b6cd7bbf370448cc53
